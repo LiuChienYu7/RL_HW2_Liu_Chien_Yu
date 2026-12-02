@@ -1,0 +1,8 @@
+# Python 3.10 (ROS 2 Iron, Ubuntu 22.04 container). rclpy and the ROS message
+# packages come from the ROS installation, not from pip.
+# CPU wheel is enough (the network is a small MLP):
+#   pip install -r requirements.txt --extra-index-url https://download.pytorch.org/whl/cpu
+torch==2.3.1
+gymnasium==0.29.1
+numpy==1.26.4
+matplotlib==3.8.4

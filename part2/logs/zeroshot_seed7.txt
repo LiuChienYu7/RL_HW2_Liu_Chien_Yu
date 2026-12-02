@@ -1,0 +1,20 @@
+[INFO] [1796024978.432764105] [hw2_test]: Connected to the simulator.
+========================================================================
+Task A evaluation | model=models/pretrain_best.pth | episodes=10 | seed=7 | backend=gazebo
+========================================================================
+ep   1/10 target=( 2.00, 4.18,2.55) yaw=  -98.9 | SUCCESS R=  517.68 steps=300 d=0.077 m psi=  1.8 deg
+ep   2/10 target=(-0.60, 3.99,1.01) yaw=  115.6 | SUCCESS R=  529.73 steps=300 d=0.081 m psi=  0.8 deg
+ep   3/10 target=( 3.38, 0.74,1.61) yaw=  -79.8 | SUCCESS R=  560.86 steps=300 d=0.081 m psi=  0.7 deg
+ep   4/10 target=(-0.96, 0.56,2.01) yaw=   19.3 | SUCCESS R=  594.45 steps=300 d=0.106 m psi=  1.3 deg
+ep   5/10 target=( 4.96, 3.34,2.24) yaw=  176.0 | SUCCESS R=  477.98 steps=300 d=0.125 m psi=  1.8 deg
+ep   6/10 target=(-1.28,-1.72,2.23) yaw= -164.2 | SUCCESS R=  504.39 steps=300 d=0.063 m psi=  1.9 deg
+ep   7/10 target=(-2.71, 1.12,1.93) yaw=  150.2 | SUCCESS R=  557.13 steps=300 d=0.081 m psi=  1.2 deg
+ep   8/10 target=( 2.03, 1.11,1.99) yaw=  -90.9 | SUCCESS R=  604.27 steps=300 d=0.092 m psi=  0.1 deg
+ep   9/10 target=(-2.91,-1.46,2.38) yaw= -107.8 | SUCCESS R=  565.46 steps=300 d=0.074 m psi=  1.8 deg
+ep  10/10 target=(-0.04,-2.97,2.66) yaw= -124.4 | SUCCESS R=  487.37 steps=300 d=0.060 m psi=  0.4 deg
+========================================================================
+Episodes evaluated : 10
+Success rate       : 100.0 %  (10/10)
+Mean episode reward: 539.93  (std 41.18)
+Control ticks      : 3000, late ticks (>5 ms): 0
+========================================================================

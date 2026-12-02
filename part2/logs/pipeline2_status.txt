@@ -1,0 +1,6 @@
+[2026-11-30 15:38:50] START hack eval (naive policy, reference disturbance)
+[2026-11-30 15:40:35] START part1 with disturbance
+[2026-11-30 15:52:15] START part1 without disturbance (restart sim)
+[2026-11-30 15:55:37] START curves
+[2026-11-30 15:55:39] START bonus plain DQN in Gazebo (restore disturbance, restart sim)
+[2026-11-30 16:51:17] ALL DONE 2

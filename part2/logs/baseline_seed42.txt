@@ -1,0 +1,107 @@
+[INFO] [1796046702.448014934] [run_baseline]: Connected to the simulator.
+run   1 target=( 3.19, 0.51,2.72) Part1=OK   hold@7.9s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=-85.3deg 
+run   2 target=(-2.25, 4.80,2.52) Part1=OK   hold@10.3s TaskA=FAIL (pos-only OK) final_d=0.07 yaw_drift=-23.0deg 
+run   3 target=(-1.98, 0.60,1.74) Part1=OK   hold@6.0s TaskA=FAIL (pos-only OK) final_d=0.22 yaw_drift=-19.1deg 
+run   4 target=( 2.15, 3.58,1.89) Part1=OK   hold@8.9s TaskA=FAIL (pos-only OK) final_d=0.04 yaw_drift=51.2deg 
+run   5 target=( 1.44,-2.49,2.66) Part1=OK   hold@7.4s TaskA=FAIL (pos-only OK) final_d=0.21 yaw_drift=-35.4deg 
+run   6 target=( 3.06,-0.16,2.94) Part1=OK   hold@7.7s TaskA=FAIL (pos-only OK) final_d=0.07 yaw_drift=-9.9deg 
+run   7 target=( 3.23,-1.44,1.93) Part1=OK   hold@8.1s TaskA=FAIL (pos-only OK) final_d=0.21 yaw_drift=-68.7deg 
+run   8 target=(-1.77, 2.46,2.49) Part1=OK   hold@7.3s TaskA=FAIL (pos-only OK) final_d=0.21 yaw_drift=-15.1deg 
+run   9 target=(-0.39,-0.04,1.94) Part1=OK   hold@5.7s TaskA=FAIL (pos-only OK) final_d=0.19 yaw_drift=-38.6deg 
+run  10 target=(-1.96, 0.81,1.45) Part1=OK   hold@6.3s TaskA=FAIL (pos-only OK) final_d=0.16 yaw_drift=44.6deg 
+run  11 target=( 0.50, 3.66,2.40) Part1=OK   hold@8.1s TaskA=FAIL (pos-only OK) final_d=0.11 yaw_drift=22.0deg 
+run  12 target=( 3.66, 3.44,1.77) Part1=OK   hold@9.9s TaskA=FAIL (pos-only OK) final_d=0.18 yaw_drift=-9.2deg 
+run  13 target=( 2.46,-1.88,1.40) Part1=OK   hold@7.1s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=4.4deg 
+run  14 target=( 3.30, 2.32,2.41) Part1=OK   hold@8.2s TaskA=FAIL (pos-only OK) final_d=0.06 yaw_drift=28.6deg 
+run  15 target=( 0.67, 1.55,1.28) Part1=OK   hold@6.0s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=-11.3deg 
+run  16 target=( 2.35, 0.77,2.13) Part1=OK   hold@6.9s TaskA=FAIL (pos-only OK) final_d=0.06 yaw_drift=20.1deg 
+run  17 target=( 2.08, 1.43,2.12) Part1=OK   hold@6.9s TaskA=FAIL (pos-only OK) final_d=0.21 yaw_drift=1.3deg 
+run  18 target=(-2.75, 0.49,1.43) Part1=OK   hold@6.9s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=50.0deg 
+run  19 target=( 3.83,-1.13,1.12) Part1=OK   hold@8.0s TaskA=FAIL (pos-only OK) final_d=0.04 yaw_drift=-39.4deg 
+run  20 target=(-0.65, 2.30,2.11) Part1=OK   hold@6.9s TaskA=FAIL (pos-only OK) final_d=0.21 yaw_drift=-9.3deg 
+run  21 target=( 2.31, 0.25,2.63) Part1=OK   hold@8.0s TaskA=FAIL (pos-only OK) final_d=0.21 yaw_drift=-0.5deg 
+run  22 target=(-2.82,-2.28,2.44) Part1=OK   hold@9.1s TaskA=FAIL (pos-only OK) final_d=0.21 yaw_drift=79.0deg 
+run  23 target=(-1.71, 1.01,1.30) Part1=OK   hold@6.1s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=14.6deg 
+run  24 target=( 0.57, 0.05,1.60) Part1=OK   hold@5.4s TaskA=FAIL (pos-only OK) final_d=0.01 yaw_drift=48.4deg 
+run  25 target=(-0.11,-2.30,1.24) Part1=OK   hold@6.4s TaskA=FAIL (pos-only OK) final_d=0.09 yaw_drift=-15.6deg 
+run  26 target=( 4.27, 2.60,1.53) Part1=OK   hold@9.3s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=-94.5deg 
+run  27 target=( 3.23, 2.74,1.90) Part1=OK   hold@8.5s TaskA=FAIL (pos-only OK) final_d=0.27 yaw_drift=-100.5deg 
+run  28 target=(-2.23, 4.22,1.91) Part1=OK   hold@9.1s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=-1.6deg 
+run  29 target=(-0.55, 1.63,1.35) Part1=OK   hold@6.4s TaskA=FAIL (pos-only OK) final_d=0.17 yaw_drift=-22.5deg 
+run  30 target=( 3.07, 2.76,1.86) Part1=OK   hold@9.1s TaskA=FAIL (pos-only OK) final_d=0.21 yaw_drift=-14.0deg 
+run  31 target=( 1.67, 2.20,1.17) Part1=OK   hold@6.8s TaskA=FAIL (pos-only OK) final_d=0.10 yaw_drift=18.8deg 
+run  32 target=(-2.67, 0.95,1.66) Part1=OK   hold@7.0s TaskA=FAIL (pos-only OK) final_d=0.05 yaw_drift=-17.8deg 
+run  33 target=(-2.17, 1.70,1.34) Part1=OK   hold@7.0s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=70.3deg 
+run  34 target=( 1.65,-0.23,2.18) Part1=OK   hold@6.2s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=31.7deg 
+run  35 target=( 4.67, 0.86,2.57) Part1=OK   hold@9.1s TaskA=FAIL (pos-only OK) final_d=0.19 yaw_drift=24.5deg 
+run  36 target=( 0.89, 0.93,2.88) Part1=OK   hold@6.7s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=57.1deg 
+run  37 target=( 0.79,-0.86,1.66) Part1=OK   hold@6.0s TaskA=FAIL (pos-only OK) final_d=0.19 yaw_drift=35.6deg 
+run  38 target=( 0.51,-2.83,2.65) Part1=OK   hold@7.6s TaskA=FAIL (pos-only OK) final_d=0.22 yaw_drift=12.4deg 
+run  39 target=(-1.88, 1.43,1.22) Part1=OK   hold@6.4s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=15.3deg 
+run  40 target=(-0.75, 2.28,2.45) Part1=OK   hold@8.4s TaskA=FAIL (pos-only OK) final_d=0.06 yaw_drift=-35.4deg 
+run  41 target=(-2.14, 4.33,1.46) Part1=OK   hold@9.9s TaskA=FAIL (pos-only OK) final_d=0.11 yaw_drift=48.6deg 
+run  42 target=( 1.44,-0.03,2.66) Part1=OK   hold@7.2s TaskA=FAIL (pos-only OK) final_d=0.24 yaw_drift=-7.1deg 
+run  43 target=(-0.46, 4.62,1.58) Part1=OK   hold@8.6s TaskA=FAIL (pos-only OK) final_d=0.23 yaw_drift=-9.6deg 
+run  44 target=(-0.95, 4.49,1.33) Part1=OK   hold@9.0s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=54.6deg 
+run  45 target=( 0.48, 4.94,2.78) Part1=OK   hold@9.3s TaskA=FAIL (pos-only OK) final_d=0.21 yaw_drift=1.0deg 
+run  46 target=( 4.13, 4.15,2.04) Part1=OK   hold@10.9s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=45.3deg 
+run  47 target=( 3.18, 2.29,1.75) Part1=OK   hold@8.1s TaskA=FAIL (pos-only OK) final_d=0.09 yaw_drift=-96.9deg 
+run  48 target=( 2.97,-0.90,2.87) Part1=OK   hold@8.2s TaskA=FAIL (pos-only OK) final_d=0.23 yaw_drift=-7.0deg 
+run  49 target=(-2.02, 3.65,1.31) Part1=OK   hold@8.6s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=-39.2deg 
+run  50 target=( 1.80, 4.00,1.39) Part1=OK   hold@9.6s TaskA=FAIL (pos-only OK) final_d=0.13 yaw_drift=-23.0deg 
+run  51 target=( 3.22, 4.77,2.00) Part1=OK   hold@9.9s TaskA=FAIL (pos-only OK) final_d=0.08 yaw_drift=6.3deg 
+run  52 target=(-2.89,-1.16,1.26) Part1=OK   hold@7.1s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=-15.9deg 
+run  53 target=(-2.03, 1.05,2.39) Part1=OK   hold@7.0s TaskA=FAIL (pos-only OK) final_d=0.21 yaw_drift=-0.6deg 
+run  54 target=(-1.40, 3.43,2.43) Part1=OK   hold@8.4s TaskA=FAIL (pos-only OK) final_d=0.01 yaw_drift=-0.4deg 
+run  55 target=(-1.95,-2.01,2.86) Part1=OK   hold@8.5s TaskA=FAIL (pos-only OK) final_d=0.05 yaw_drift=2.7deg 
+run  56 target=(-0.59, 0.91,2.33) Part1=OK   hold@6.0s TaskA=FAIL (pos-only OK) final_d=0.01 yaw_drift=24.7deg 
+run  57 target=(-0.71, 4.40,1.05) Part1=OK   hold@9.1s TaskA=FAIL (pos-only OK) final_d=0.19 yaw_drift=0.2deg 
+run  58 target=( 2.07,-2.15,1.28) Part1=OK   hold@7.0s TaskA=FAIL (pos-only OK) final_d=0.21 yaw_drift=-64.2deg 
+run  59 target=( 4.73, 1.77,2.87) Part1=OK   hold@9.2s TaskA=FAIL (pos-only OK) final_d=0.04 yaw_drift=11.3deg 
+run  60 target=( 0.74, 3.28,1.04) Part1=OK   hold@7.6s TaskA=FAIL (pos-only OK) final_d=0.16 yaw_drift=28.3deg 
+run  61 target=( 3.64, 3.37,1.47) Part1=OK   hold@8.9s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=-11.4deg 
+run  62 target=( 1.85, 3.94,2.21) Part1=OK   hold@8.8s TaskA=FAIL (pos-only OK) final_d=0.18 yaw_drift=3.1deg 
+run  63 target=(-0.01, 0.41,2.30) Part1=OK   hold@6.1s TaskA=FAIL (pos-only OK) final_d=0.21 yaw_drift=-18.0deg 
+run  64 target=( 0.63,-1.02,1.47) Part1=OK   hold@5.5s TaskA=FAIL (pos-only OK) final_d=0.07 yaw_drift=-34.1deg 
+run  65 target=( 3.53,-2.16,1.13) Part1=OK   hold@8.3s TaskA=FAIL (pos-only OK) final_d=0.23 yaw_drift=48.9deg 
+run  66 target=(-1.83, 3.60,1.62) Part1=OK   hold@8.5s TaskA=FAIL (pos-only OK) final_d=0.07 yaw_drift=-44.4deg 
+run  67 target=( 4.37,-1.68,1.57) Part1=OK   hold@9.9s TaskA=FAIL (pos-only OK) final_d=0.09 yaw_drift=-16.4deg 
+run  68 target=(-2.08,-2.83,1.11) Part1=OK   hold@7.9s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=-64.3deg 
+run  69 target=(-2.57, 1.73,2.36) Part1=OK   hold@7.8s TaskA=FAIL (pos-only OK) final_d=0.19 yaw_drift=20.4deg 
+run  70 target=(-0.46, 1.04,2.75) Part1=OK   hold@6.1s TaskA=FAIL (pos-only OK) final_d=0.19 yaw_drift=-38.5deg 
+run  71 target=(-2.65,-1.55,1.47) Part1=OK   hold@7.3s TaskA=FAIL (pos-only OK) final_d=0.02 yaw_drift=-1.5deg 
+run  72 target=( 1.57, 0.33,1.10) Part1=OK   hold@6.1s TaskA=FAIL (pos-only OK) final_d=0.14 yaw_drift=-60.4deg 
+run  73 target=( 1.19,-2.19,2.67) Part1=OK   hold@7.3s TaskA=FAIL (pos-only OK) final_d=0.06 yaw_drift=-10.5deg 
+run  74 target=( 4.40,-2.21,2.69) Part1=OK   hold@9.7s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=34.3deg 
+run  75 target=( 4.84, 3.42,2.56) Part1=OK   hold@13.0s TaskA=FAIL (pos-only OK) final_d=0.21 yaw_drift=13.5deg 
+run  76 target=( 3.23,-1.92,2.07) Part1=OK   hold@8.5s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=17.6deg 
+run  77 target=( 3.86, 0.70,1.77) Part1=OK   hold@8.3s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=-28.5deg 
+run  78 target=(-0.87,-1.88,1.96) Part1=OK   hold@6.4s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=15.8deg 
+run  79 target=(-1.14,-0.06,1.73) Part1=OK   hold@5.9s TaskA=OK (pos-only OK) final_d=0.20 yaw_drift=-57.6deg 
+run  80 target=( 0.04, 2.49,1.59) Part1=OK   hold@7.4s TaskA=FAIL (pos-only OK) final_d=0.22 yaw_drift=46.0deg 
+run  81 target=( 4.33, 0.85,1.66) Part1=OK   hold@8.9s TaskA=OK (pos-only OK) final_d=0.20 yaw_drift=12.2deg 
+run  82 target=( 3.79, 2.22,2.61) Part1=OK   hold@9.5s TaskA=FAIL (pos-only OK) final_d=0.05 yaw_drift=65.9deg 
+run  83 target=( 2.06,-0.69,2.47) Part1=OK   hold@7.1s TaskA=FAIL (pos-only OK) final_d=0.21 yaw_drift=104.7deg 
+run  84 target=( 2.56, 3.89,1.26) Part1=OK   hold@8.7s TaskA=FAIL (pos-only OK) final_d=0.09 yaw_drift=14.6deg 
+run  85 target=(-2.24, 2.81,1.17) Part1=OK   hold@7.8s TaskA=FAIL (pos-only OK) final_d=0.24 yaw_drift=44.5deg 
+run  86 target=(-1.90, 4.67,2.60) Part1=OK   hold@9.1s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=-36.6deg 
+run  87 target=( 3.26, 3.36,2.89) Part1=OK   hold@9.0s TaskA=FAIL (pos-only OK) final_d=0.07 yaw_drift=-3.5deg 
+run  88 target=( 1.72,-2.24,2.23) Part1=OK   hold@7.2s TaskA=FAIL (pos-only OK) final_d=0.19 yaw_drift=32.6deg 
+run  89 target=( 1.52, 1.58,1.93) Part1=OK   hold@7.5s TaskA=FAIL (pos-only OK) final_d=0.19 yaw_drift=13.0deg 
+run  90 target=( 3.11, 3.39,1.98) Part1=OK   hold@8.7s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=21.7deg 
+run  91 target=( 4.45,-2.04,1.23) Part1=OK   hold@8.9s TaskA=FAIL (pos-only OK) final_d=0.21 yaw_drift=26.9deg 
+run  92 target=( 2.26, 0.35,2.55) Part1=OK   hold@6.8s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=-28.1deg 
+run  93 target=(-0.33, 4.19,2.53) Part1=OK   hold@8.5s TaskA=FAIL (pos-only OK) final_d=0.21 yaw_drift=-34.6deg 
+run  94 target=(-0.09,-0.48,1.32) Part1=OK   hold@5.0s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=-25.8deg 
+run  95 target=( 4.49, 0.50,1.77) Part1=OK   hold@8.5s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=51.3deg 
+run  96 target=( 1.42, 4.49,2.56) Part1=OK   hold@9.0s TaskA=FAIL (pos-only OK) final_d=0.19 yaw_drift=-52.7deg 
+run  97 target=( 0.01, 4.89,2.44) Part1=OK   hold@9.1s TaskA=FAIL (pos-only OK) final_d=0.20 yaw_drift=-0.7deg 
+run  98 target=(-2.05, 3.80,2.27) Part1=OK   hold@9.0s TaskA=FAIL (pos-only OK) final_d=0.05 yaw_drift=27.5deg 
+run  99 target=( 1.71, 2.49,1.02) Part1=OK   hold@7.1s TaskA=FAIL (pos-only OK) final_d=0.23 yaw_drift=17.1deg 
+run 100 target=( 3.60,-0.64,1.92) Part1=OK   hold@8.2s TaskA=FAIL (pos-only OK) final_d=0.21 yaw_drift=-1.5deg 
+========================================================================
+Profile 1x, seed 42, 100 runs
+Part 1 criterion (any 3 s within 0.3 m) : 100/100 = 100.0 %
+Task A criterion (final 3 s, 0.3 m+10deg): 2/100 = 2.0 %
+Task A position-only                     : 100/100 = 100.0 %
+Results written to ../part2/logs/baseline_taskA_seed42.csv

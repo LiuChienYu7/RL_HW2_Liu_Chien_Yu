@@ -1,0 +1,15 @@
+# Record of the disturbance values in nsysu_drone_bringup/config/drone.yaml that
+# were used for training (Gazebo fine-tuning) and testing.  The simulator does NOT
+# read this file; evaluation uses the TAs' environment.
+# Reference profile, HW2 Rev. 2 section 2.4  (update if the TAs' confirmed values differ)
+motionSmallNoise: 0.05
+motionDriftNoise: 0.10
+motionDriftNoiseTime: 5.0
+# All other drone.yaml values: repository defaults (unchanged).
+
+# Surrogate pre-training (part2/surrogate.py) randomises per episode:
+#   motionSmallNoise  ~ U[0, 2] x 0.05
+#   motionDriftNoise  ~ U[0, 2] x 0.10
+#   motionDriftNoiseTime ~ U[0.8, 1.2] x 5.0
+#   PID gains x U[0.85, 1.15], vertical accel bias U[-0.3, 0.3] m/s^2,
+#   command latency U[0, 10] ms, observation lead 20 ms +[-10, +15] ms

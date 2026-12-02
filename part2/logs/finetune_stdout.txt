@@ -1,0 +1,36 @@
+[INFO] [1796025317.519477516] [hw2_drone_interface]: Connected to the simulator.
+Initialised weights from models/pretrain_best.pth
+[finetune] t=    3000 ep=   10 R=   500.6 succ(last50)=1.00 d=0.07 psi=1.5 eps=0.047 fail=None 332s
+[finetune] t=    5875 ep=   20 R=    18.6 succ(last50)=0.90 d=3.94 psi=7.5 eps=0.044 fail=out_of_bounds_z_high 661s
+[finetune] t=    8875 ep=   30 R=   588.8 succ(last50)=0.93 d=0.04 psi=2.0 eps=0.041 fail=None 1004s
+[finetune] t=   11875 ep=   40 R=   568.1 succ(last50)=0.95 d=0.08 psi=1.2 eps=0.038 fail=None 1347s
+[finetune] t=   14875 ep=   50 R=   515.6 succ(last50)=0.96 d=0.08 psi=0.2 eps=0.035 fail=None 1695s
+[finetune] t=   17875 ep=   60 R=   506.6 succ(last50)=0.96 d=0.08 psi=0.4 eps=0.032 fail=None 5622s
+[finetune] t=   20875 ep=   70 R=   500.6 succ(last50)=0.98 d=0.06 psi=0.9 eps=0.029 fail=None 5961s
+[finetune] t=   23760 ep=   80 R=   492.8 succ(last50)=0.96 d=0.10 psi=0.4 eps=0.026 fail=None 6281s
+[finetune] t=   26760 ep=   90 R=   554.3 succ(last50)=0.96 d=0.07 psi=1.7 eps=0.023 fail=None 6613s
+[finetune] t=   29667 ep=  100 R=   535.9 succ(last50)=0.94 d=0.08 psi=0.8 eps=0.020 fail=None 6935s
+[finetune] t=   32667 ep=  110 R=   537.5 succ(last50)=0.92 d=0.04 psi=1.7 eps=0.020 fail=None 7274s
+[finetune] t=   35667 ep=  120 R=   522.0 succ(last50)=0.90 d=0.05 psi=2.2 eps=0.020 fail=None 7605s
+[finetune] t=   38667 ep=  130 R=   470.3 succ(last50)=0.92 d=0.07 psi=2.0 eps=0.020 fail=None 7937s
+[finetune] t=   41402 ep=  140 R=   507.6 succ(last50)=0.90 d=0.05 psi=0.1 eps=0.020 fail=None 8246s
+[finetune] t=   44402 ep=  150 R=   564.5 succ(last50)=0.92 d=0.08 psi=0.7 eps=0.020 fail=None 8577s
+[finetune] t=   47402 ep=  160 R=   611.5 succ(last50)=0.94 d=0.10 psi=0.9 eps=0.020 fail=None 8910s
+[finetune] t=   50402 ep=  170 R=   539.0 succ(last50)=0.98 d=0.09 psi=2.3 eps=0.020 fail=None 9242s
+[finetune] t=   53402 ep=  180 R=   557.8 succ(last50)=0.98 d=0.05 psi=0.9 eps=0.020 fail=None 9575s
+[finetune] t=   56402 ep=  190 R=   528.0 succ(last50)=1.00 d=0.05 psi=0.4 eps=0.020 fail=None 9910s
+[finetune] t=   59402 ep=  200 R=   396.1 succ(last50)=1.00 d=0.04 psi=1.1 eps=0.020 fail=None 10241s
+[finetune] t=   62402 ep=  210 R=   575.5 succ(last50)=1.00 d=0.06 psi=0.1 eps=0.020 fail=None 10573s
+[finetune] t=   65402 ep=  220 R=   610.0 succ(last50)=0.98 d=0.08 psi=0.4 eps=0.020 fail=None 10907s
+[finetune] t=   68402 ep=  230 R=   518.7 succ(last50)=0.98 d=0.06 psi=1.6 eps=0.020 fail=None 11239s
+[finetune] t=   71402 ep=  240 R=   610.9 succ(last50)=0.98 d=0.10 psi=0.4 eps=0.020 fail=None 11570s
+[finetune] t=   74279 ep=  250 R=   -50.5 succ(last50)=0.96 d=13.06 psi=52.2 eps=0.020 fail=out_of_bounds_z_high 11892s
+[finetune] t=   77279 ep=  260 R=   511.1 succ(last50)=0.96 d=0.08 psi=0.1 eps=0.020 fail=None 12223s
+[finetune] t=   80279 ep=  270 R=   564.6 succ(last50)=0.98 d=0.06 psi=0.6 eps=0.020 fail=None 12556s
+[finetune] t=   83279 ep=  280 R=   493.4 succ(last50)=0.98 d=0.03 psi=0.6 eps=0.020 fail=None 12887s
+[finetune] t=   86279 ep=  290 R=   548.3 succ(last50)=0.98 d=0.05 psi=0.4 eps=0.020 fail=None 13220s
+[finetune] t=   89279 ep=  300 R=   518.5 succ(last50)=1.00 d=0.07 psi=0.2 eps=0.020 fail=None 13552s
+[finetune] t=   92279 ep=  310 R=   586.5 succ(last50)=1.00 d=0.11 psi=0.1 eps=0.020 fail=None 13884s
+[finetune] t=   94998 ep=  320 R=   646.5 succ(last50)=0.98 d=0.05 psi=0.5 eps=0.020 fail=None 14187s
+[finetune] t=   97998 ep=  330 R=   529.0 succ(last50)=0.98 d=0.09 psi=1.0 eps=0.020 fail=None 14520s
+Saved /root/HW2/part2/models/finetune_final.pth (t=100000, 14746s)

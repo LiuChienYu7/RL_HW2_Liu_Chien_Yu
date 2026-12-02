@@ -1,0 +1,110 @@
+[INFO] [1796058023.007690919] [hw2_test]: Connected to the simulator.
+========================================================================
+Task A evaluation | model=models/dqn_hover_finetuned.pth | episodes=100 | seed=100 | backend=gazebo
+========================================================================
+ep   1/100 target=( 3.68, 1.77,1.58) yaw= -164.5 | SUCCESS R=  472.67 steps=300 d=0.041 m psi=  1.0 deg
+ep   2/100 target=( 4.79, 1.77,2.58) yaw=  147.7 | SUCCESS R=  485.22 steps=300 d=0.060 m psi=  0.8 deg
+ep   3/100 target=( 2.51,-1.48,2.96) yaw=  -77.5 | SUCCESS R=  532.73 steps=300 d=0.123 m psi=  0.2 deg
+ep   4/100 target=( 2.03, 1.65,2.20) yaw=   12.7 | SUCCESS R=  590.38 steps=300 d=0.038 m psi=  0.4 deg
+ep   5/100 target=( 4.97, 1.02,2.54) yaw=   -2.1 | SUCCESS R=  477.99 steps=300 d=0.084 m psi=  0.8 deg
+ep   6/100 target=( 4.98, 4.83,1.79) yaw=  -64.1 | SUCCESS R=  468.76 steps=300 d=0.072 m psi=  0.5 deg
+ep   7/100 target=( 3.90, 3.39,2.38) yaw=  -32.9 | SUCCESS R=  520.66 steps=300 d=0.047 m psi=  1.6 deg
+ep   8/100 target=( 0.12,-1.95,2.25) yaw= -150.3 | SUCCESS R=  527.47 steps=300 d=0.115 m psi=  3.2 deg
+ep   9/100 target=(-0.80, 2.25,1.03) yaw=  120.4 | SUCCESS R=  531.17 steps=300 d=0.049 m psi=  1.1 deg
+ep  10/100 target=(-2.42, 1.19,2.09) yaw=  -98.2 | SUCCESS R=  572.37 steps=300 d=0.054 m psi=  0.4 deg
+ep  11/100 target=( 4.65,-0.27,2.01) yaw=  132.3 | SUCCESS R=  519.74 steps=300 d=0.025 m psi=  1.9 deg
+ep  12/100 target=( 2.26, 0.08,1.19) yaw=  164.1 | SUCCESS R=  547.93 steps=300 d=0.044 m psi=  0.4 deg
+ep  13/100 target=( 1.72, 1.66,2.19) yaw= -126.4 | SUCCESS R=  579.22 steps=300 d=0.108 m psi=  1.6 deg
+ep  14/100 target=( 1.48, 1.51,2.16) yaw= -113.4 | SUCCESS R=  586.40 steps=300 d=0.023 m psi=  1.5 deg
+ep  15/100 target=( 2.68,-2.44,1.65) yaw= -141.5 | SUCCESS R=  545.01 steps=300 d=0.021 m psi=  2.1 deg
+ep  16/100 target=( 2.98, 1.01,1.93) yaw= -153.5 | SUCCESS R=  539.34 steps=300 d=0.091 m psi=  1.0 deg
+ep  17/100 target=( 0.54,-1.21,1.61) yaw=  -38.0 | SUCCESS R=  630.99 steps=300 d=0.052 m psi=  1.1 deg
+ep  18/100 target=( 2.65, 3.29,1.71) yaw=   61.2 | SUCCESS R=  537.27 steps=300 d=0.014 m psi=  0.7 deg
+ep  19/100 target=( 1.08, 2.37,1.66) yaw=  143.4 | SUCCESS R=  530.50 steps=300 d=0.049 m psi=  1.4 deg
+ep  20/100 target=( 2.30,-1.47,2.15) yaw=   89.8 | SUCCESS R=  576.82 steps=300 d=0.043 m psi=  0.5 deg
+ep  21/100 target=( 3.24, 0.50,1.56) yaw=   41.8 | SUCCESS R=  510.42 steps=300 d=0.052 m psi=  2.8 deg
+ep  22/100 target=( 2.84, 1.06,1.37) yaw=   41.1 | SUCCESS R=  581.62 steps=300 d=0.080 m psi=  2.7 deg
+ep  23/100 target=( 3.08, 4.32,2.99) yaw=  -47.4 | SUCCESS R=  539.09 steps=300 d=0.036 m psi=  1.7 deg
+ep  24/100 target=( 3.44, 2.52,2.95) yaw=    3.2 | SUCCESS R=  533.40 steps=300 d=0.079 m psi=  1.6 deg
+ep  25/100 target=( 3.89, 1.03,1.58) yaw=  165.7 | SUCCESS R=  512.59 steps=300 d=0.068 m psi=  1.7 deg
+ep  26/100 target=(-0.73,-0.51,1.12) yaw= -179.8 | SUCCESS R=  418.47 steps=300 d=0.057 m psi=  1.7 deg
+ep  27/100 target=(-0.27,-0.83,2.45) yaw= -174.7 | SUCCESS R=  518.86 steps=300 d=0.054 m psi=  2.4 deg
+ep  28/100 target=( 4.13, 3.53,2.82) yaw=   96.3 | SUCCESS R=  499.64 steps=300 d=0.103 m psi=  3.1 deg
+ep  29/100 target=( 2.26, 3.11,2.76) yaw=  127.4 | SUCCESS R=  540.22 steps=300 d=0.055 m psi=  0.8 deg
+ep  30/100 target=(-0.84, 4.62,2.99) yaw=   69.7 | SUCCESS R=  506.37 steps=300 d=0.060 m psi=  1.0 deg
+ep  31/100 target=( 1.90, 1.91,2.37) yaw=  146.3 | SUCCESS R=  546.98 steps=300 d=0.093 m psi=  2.3 deg
+ep  32/100 target=(-0.53, 0.21,1.63) yaw=   79.9 | SUCCESS R=  629.88 steps=300 d=0.080 m psi=  1.2 deg
+ep  33/100 target=(-2.73, 0.23,1.81) yaw=  -38.4 | SUCCESS R=  583.26 steps=300 d=0.051 m psi=  2.1 deg
+ep  34/100 target=( 1.55,-1.04,2.78) yaw=  -43.9 | SUCCESS R=  569.67 steps=300 d=0.024 m psi=  1.9 deg
+ep  35/100 target=( 4.66, 4.44,1.70) yaw=  -47.2 | SUCCESS R=  492.55 steps=300 d=0.025 m psi=  1.0 deg
+ep  36/100 target=( 1.96, 0.18,1.22) yaw=  -78.5 | SUCCESS R=  590.20 steps=300 d=0.057 m psi=  0.9 deg
+ep  37/100 target=(-1.51, 0.37,2.78) yaw=  -11.5 | SUCCESS R=  562.33 steps=300 d=0.017 m psi=  1.4 deg
+ep  38/100 target=(-2.63, 3.14,2.72) yaw=  138.0 | SUCCESS R=  551.08 steps=300 d=0.094 m psi=  0.4 deg
+ep  39/100 target=( 0.35,-0.64,2.94) yaw=  -43.2 | SUCCESS R=  501.97 steps=300 d=0.054 m psi=  1.4 deg
+ep  40/100 target=( 1.47, 4.84,2.70) yaw=  140.9 | SUCCESS R=  480.19 steps=300 d=0.054 m psi=  0.1 deg
+ep  41/100 target=( 4.36, 2.69,1.65) yaw= -112.1 | SUCCESS R=  473.09 steps=300 d=0.083 m psi=  1.3 deg
+ep  42/100 target=( 2.97, 1.58,1.17) yaw=  131.5 | SUCCESS R=  556.84 steps=300 d=0.024 m psi=  1.4 deg
+ep  43/100 target=(-2.26, 3.76,2.60) yaw=  172.4 | SUCCESS R=  508.07 steps=300 d=0.051 m psi=  1.8 deg
+ep  44/100 target=(-0.79,-2.79,2.03) yaw=  156.0 | SUCCESS R=  555.35 steps=300 d=0.026 m psi=  1.2 deg
+ep  45/100 target=( 4.57,-0.17,1.78) yaw=  166.2 | SUCCESS R=  508.45 steps=300 d=0.036 m psi=  2.5 deg
+ep  46/100 target=( 3.55, 4.51,2.62) yaw=    3.6 | SUCCESS R=  528.29 steps=300 d=0.091 m psi=  2.2 deg
+ep  47/100 target=(-1.89, 1.18,1.18) yaw=  102.0 | SUCCESS R=  589.28 steps=300 d=0.041 m psi=  2.8 deg
+ep  48/100 target=( 2.67, 1.65,1.71) yaw=   81.4 | SUCCESS R=  576.11 steps=300 d=0.012 m psi=  2.8 deg
+ep  49/100 target=( 0.49, 0.57,2.23) yaw=   39.8 | SUCCESS R=  567.00 steps=300 d=0.037 m psi=  0.7 deg
+ep  50/100 target=(-1.26, 2.89,1.37) yaw=  106.4 | SUCCESS R=  536.66 steps=300 d=0.039 m psi=  2.1 deg
+ep  51/100 target=(-0.71, 0.98,2.38) yaw=  -18.7 | SUCCESS R=  588.87 steps=300 d=0.042 m psi=  1.5 deg
+ep  52/100 target=( 0.92,-2.30,2.55) yaw=  -19.8 | SUCCESS R=  585.65 steps=300 d=0.109 m psi=  1.9 deg
+ep  53/100 target=( 1.42,-1.39,2.32) yaw= -157.9 | SUCCESS R=  544.21 steps=300 d=0.045 m psi=  0.1 deg
+ep  54/100 target=(-1.57, 2.50,2.40) yaw=    3.6 | SUCCESS R=  586.14 steps=300 d=0.035 m psi=  2.6 deg
+ep  55/100 target=(-1.20, 4.71,1.17) yaw=  -92.2 | SUCCESS R=  433.83 steps=300 d=0.072 m psi=  0.3 deg
+ep  56/100 target=( 3.32, 3.20,2.18) yaw=    8.4 | SUCCESS R=  562.92 steps=300 d=0.029 m psi=  1.3 deg
+ep  57/100 target=(-0.23,-1.72,2.29) yaw=  -35.9 | SUCCESS R=  594.39 steps=300 d=0.057 m psi=  2.3 deg
+ep  58/100 target=( 3.19,-1.72,1.81) yaw=   44.6 | SUCCESS R=  572.09 steps=300 d=0.059 m psi=  1.7 deg
+ep  59/100 target=( 0.51,-2.77,2.08) yaw= -147.9 | SUCCESS R=  527.96 steps=300 d=0.023 m psi=  1.7 deg
+ep  60/100 target=(-2.86,-1.25,1.37) yaw=   83.2 | SUCCESS R=  506.54 steps=300 d=0.020 m psi=  1.8 deg
+ep  61/100 target=( 2.60, 3.33,2.59) yaw=  162.8 | SUCCESS R=  514.76 steps=300 d=0.052 m psi=  1.7 deg
+ep  62/100 target=( 0.60, 3.95,2.29) yaw=   53.0 | SUCCESS R=  518.83 steps=300 d=0.069 m psi=  1.7 deg
+ep  63/100 target=(-1.65, 4.00,2.46) yaw=   40.0 | SUCCESS R=  514.37 steps=300 d=0.066 m psi=  1.1 deg
+ep  64/100 target=(-0.69,-0.94,2.38) yaw=  112.6 | SUCCESS R=  600.22 steps=300 d=0.074 m psi=  0.9 deg
+ep  65/100 target=( 3.38,-2.86,2.79) yaw=    6.4 | SUCCESS R=  555.40 steps=300 d=0.075 m psi=  0.7 deg
+ep  66/100 target=(-1.26, 2.82,2.54) yaw=  154.0 | SUCCESS R=  521.86 steps=300 d=0.046 m psi=  1.3 deg
+ep  67/100 target=( 0.67, 1.90,2.94) yaw=  -26.3 | SUCCESS R=  539.54 steps=300 d=0.068 m psi=  1.5 deg
+ep  68/100 target=(-2.01, 2.87,2.64) yaw=   21.9 | SUCCESS R=  509.34 steps=300 d=0.074 m psi=  1.5 deg
+ep  69/100 target=( 0.71,-1.14,2.91) yaw=  140.7 | SUCCESS R=  561.01 steps=300 d=0.081 m psi=  1.6 deg
+ep  70/100 target=(-2.64,-1.87,1.90) yaw=   30.4 | SUCCESS R=  577.13 steps=300 d=0.051 m psi=  0.6 deg
+ep  71/100 target=( 1.90,-0.41,1.36) yaw= -155.6 | SUCCESS R=  509.22 steps=300 d=0.039 m psi=  0.3 deg
+ep  72/100 target=( 3.96, 1.94,1.72) yaw=  106.2 | SUCCESS R=  527.07 steps=300 d=0.046 m psi=  2.2 deg
+ep  73/100 target=( 3.38, 0.89,2.56) yaw=  120.0 | SUCCESS R=  517.63 steps=300 d=0.029 m psi=  1.5 deg
+ep  74/100 target=( 0.32,-2.83,2.42) yaw=  -82.6 | SUCCESS R=  584.11 steps=300 d=0.088 m psi=  0.9 deg
+ep  75/100 target=(-1.34,-1.43,2.16) yaw= -176.1 | SUCCESS R=  508.19 steps=300 d=0.054 m psi=  0.3 deg
+ep  76/100 target=( 3.40, 0.55,1.61) yaw=   81.5 | SUCCESS R=  560.96 steps=300 d=0.028 m psi=  0.9 deg
+ep  77/100 target=( 4.87,-0.16,2.27) yaw=  -63.4 | SUCCESS R=  451.50 steps=300 d=0.075 m psi=  2.1 deg
+ep  78/100 target=( 1.09, 0.56,2.51) yaw=  -90.1 | SUCCESS R=  587.95 steps=300 d=0.064 m psi=  2.5 deg
+ep  79/100 target=( 1.29,-2.92,2.61) yaw=  -50.8 | SUCCESS R=  575.52 steps=300 d=0.079 m psi=  0.9 deg
+ep  80/100 target=( 0.50,-0.84,1.34) yaw=  -98.7 | SUCCESS R=  617.52 steps=300 d=0.030 m psi=  1.5 deg
+ep  81/100 target=( 0.54, 4.08,2.32) yaw=  -42.2 | SUCCESS R=  540.30 steps=300 d=0.017 m psi=  1.3 deg
+ep  82/100 target=(-1.81, 2.58,2.55) yaw=  117.3 | SUCCESS R=  574.78 steps=300 d=0.031 m psi=  1.4 deg
+ep  83/100 target=(-1.97,-2.12,2.19) yaw=  138.3 | SUCCESS R=  561.93 steps=300 d=0.060 m psi=  0.6 deg
+ep  84/100 target=( 2.71, 4.81,2.92) yaw=  101.3 | SUCCESS R=  504.65 steps=300 d=0.040 m psi=  1.8 deg
+ep  85/100 target=(-1.93, 0.17,2.38) yaw=   91.5 | SUCCESS R=  590.85 steps=300 d=0.080 m psi=  1.1 deg
+ep  86/100 target=( 2.60, 3.99,2.73) yaw=   87.9 | SUCCESS R=  532.19 steps=300 d=0.057 m psi=  0.9 deg
+ep  87/100 target=( 0.18,-1.64,1.85) yaw= -108.8 | SUCCESS R=  597.95 steps=300 d=0.081 m psi=  1.2 deg
+ep  88/100 target=( 0.92,-0.94,1.30) yaw=  150.3 | SUCCESS R=  549.94 steps=300 d=0.041 m psi=  1.6 deg
+ep  89/100 target=( 1.18, 3.26,2.70) yaw=   31.8 | SUCCESS R=  559.12 steps=300 d=0.036 m psi=  1.8 deg
+ep  90/100 target=( 1.19, 3.15,1.31) yaw=  -55.4 | SUCCESS R=  580.64 steps=300 d=0.014 m psi=  1.0 deg
+ep  91/100 target=( 3.72, 3.45,1.17) yaw=  148.7 | fail    R=  -47.93 steps= 38 d=4.387 m psi= 53.4 deg [out_of_bounds_z_low]
+ep  92/100 target=(-0.89, 1.55,1.43) yaw= -152.7 | SUCCESS R=  568.26 steps=300 d=0.090 m psi=  1.1 deg
+ep  93/100 target=( 3.97, 2.74,1.12) yaw=   95.8 | SUCCESS R=  528.01 steps=300 d=0.052 m psi=  0.8 deg
+ep  94/100 target=( 2.80, 4.28,2.91) yaw=  152.6 | SUCCESS R=  478.21 steps=300 d=0.061 m psi=  2.0 deg
+ep  95/100 target=(-0.26, 1.46,2.73) yaw=  -87.9 | SUCCESS R=  543.91 steps=300 d=0.022 m psi=  0.3 deg
+ep  96/100 target=( 3.16, 0.78,1.63) yaw= -163.7 | SUCCESS R=  499.49 steps=300 d=0.055 m psi=  1.6 deg
+ep  97/100 target=( 1.69, 4.90,1.23) yaw=   54.6 | SUCCESS R=  464.56 steps=300 d=0.052 m psi=  2.7 deg
+ep  98/100 target=( 2.84, 2.06,2.66) yaw=   15.1 | SUCCESS R=  561.47 steps=300 d=0.077 m psi=  2.0 deg
+ep  99/100 target=(-0.03,-1.12,2.38) yaw=  -46.7 | SUCCESS R=  602.35 steps=300 d=0.017 m psi=  0.2 deg
+ep 100/100 target=( 3.67, 1.65,1.46) yaw=   -0.5 | SUCCESS R=  541.24 steps=300 d=0.015 m psi=  0.2 deg
+========================================================================
+Episodes evaluated : 100
+Success rate       : 99.0 %  (99/100)
+Mean episode reward: 535.27  (std 71.74)
+Control ticks      : 29738, late ticks (>5 ms): 3
+========================================================================

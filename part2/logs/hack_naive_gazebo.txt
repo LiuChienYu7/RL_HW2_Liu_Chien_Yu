@@ -1,0 +1,20 @@
+[INFO] [1796053136.234897978] [hw2_test]: Connected to the simulator.
+========================================================================
+Task A evaluation | model=models/hack_naive_final.pth | episodes=10 | seed=42 | backend=gazebo
+========================================================================
+ep   1/10 target=( 3.19, 0.51,2.72) yaw=   71.1 | fail    R=  -50.23 steps= 24 d=3.885 m psi= 86.6 deg [out_of_bounds_z_low]
+ep   2/10 target=(-2.25, 4.80,2.52) yaw=  103.0 | fail    R=  -49.07 steps= 23 d=5.076 m psi= 79.4 deg [out_of_bounds_z_low]
+ep   3/10 target=(-1.98, 0.60,1.74) yaw=  153.6 | fail    R=  -48.95 steps= 59 d=2.168 m psi= 87.8 deg [out_of_bounds_z_low]
+ep   4/10 target=( 2.15, 3.58,1.89) yaw=  -98.2 | fail    R=  -48.45 steps= 55 d=3.339 m psi=129.4 deg [out_of_bounds_z_low]
+ep   5/10 target=( 1.44,-2.49,2.66) yaw=   47.4 | fail    R=  -47.35 steps= 40 d=3.545 m psi= 34.3 deg [out_of_bounds_z_low]
+ep   6/10 target=( 3.06,-0.16,2.94) yaw=  141.5 | fail    R=  -51.05 steps= 57 d=4.306 m psi=109.4 deg [out_of_bounds_z_low]
+ep   7/10 target=( 3.23,-1.44,1.93) yaw= -164.2 | fail    R=  -48.95 steps= 23 d=3.405 m psi=147.4 deg [out_of_bounds_z_low]
+ep   8/10 target=(-1.77, 2.46,2.49) yaw=  168.3 | fail    R=  -48.78 steps=107 d=2.486 m psi=131.4 deg [out_of_bounds_z_low]
+ep   9/10 target=(-0.39,-0.04,1.94) yaw= -111.8 | fail    R=  -42.25 steps=150 d=2.011 m psi=149.1 deg [out_of_bounds_z_low]
+ep  10/10 target=(-1.96, 0.81,1.45) yaw=   61.1 | fail    R=  -37.49 steps=144 d=1.632 m psi= 90.9 deg [out_of_bounds_z_low]
+========================================================================
+Episodes evaluated : 10
+Success rate       : 0.0 %  (0/10)
+Mean episode reward: -47.26  (std 3.95)
+Control ticks      : 682, late ticks (>5 ms): 0
+========================================================================
